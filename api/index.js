@@ -13,7 +13,7 @@ export default async function handler() {
         redirect: 'GET /:hash (8 characters)',
         stats: 'GET /api/stats/:hash'
       },
-      documentation: 'https://github.com/your-repo/dbpq-backend'
+      documentation: 'https://github.com/goo-tech/dbpq-backend'
     }),
     { 
       status: 200,
